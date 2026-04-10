@@ -1,4 +1,5 @@
 ![Ideaflow Dev](./banner.svg)
+![Ideaflow Dev Banner](./banner-dev.svg)
 
 # Ideaflow Dev — Framework de Desenvolvimento
 
