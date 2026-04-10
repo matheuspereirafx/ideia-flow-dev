@@ -1,0 +1,13 @@
+{
+  "module-code": "custom",
+  "capabilities": [
+    {
+      "name": "agente-helper",
+      "description": "Guia do framework Ideaflow Dev. Mostra todos os comandos, explica cada agente, indica o próximo passo com base no contexto atual do projeto e responde perguntas sobre o framework.",
+      "supports-headless": false,
+      "phase-name": "0-helper",
+      "is-required": false,
+      "output-location": "docs"
+    }
+  ]
+}

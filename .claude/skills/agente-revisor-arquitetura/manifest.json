@@ -1,0 +1,15 @@
+{
+  "module-code": "custom",
+  "capabilities": [
+    {
+      "name": "agente-revisor-arquitetura",
+      "description": "Programador sênior especialista em cibersegurança e arquitetura. Revisa todos os docs do projeto em 6 camadas: segurança, banco, arquitetura, stack, UX e consistência. Gera security-review.md + checklist de correções.",
+      "supports-headless": false,
+      "phase-name": "6-revisao",
+      "after": ["agente-prd"],
+      "before": ["agente-sm"],
+      "is-required": true,
+      "output-location": "docs"
+    }
+  ]
+}

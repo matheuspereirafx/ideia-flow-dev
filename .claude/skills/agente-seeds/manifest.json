@@ -1,0 +1,14 @@
+{
+  "module-code": "custom",
+  "capabilities": [
+    {
+      "name": "agente-seeds",
+      "description": "Gera db/seeds.rb completo com dados realistas e coerentes. Lê schema.md e schema.rb do projeto Rails para entender estrutura e relacionamentos.",
+      "supports-headless": false,
+      "phase-name": "7-desenvolvimento",
+      "after": ["agente-banco-dados"],
+      "is-required": false,
+      "output-location": "db"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "module-code": "custom",
+  "capabilities": [
+    {
+      "name": "agente-qa",
+      "description": "Agente de QA com dois modos: PLANEJAR (documenta todos os testes em qa-plan.md + checklist) e GERAR (gera código RSpec de um teste específico). Cobre unitário, integração e sistema.",
+      "supports-headless": false,
+      "phase-name": "8-qa",
+      "after": ["agente-revisor-arquitetura"],
+      "is-required": false,
+      "output-location": "docs"
+    }
+  ]
+}

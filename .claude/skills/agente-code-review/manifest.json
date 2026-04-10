@@ -1,0 +1,13 @@
+{
+  "module-code": "custom",
+  "capabilities": [
+    {
+      "name": "agente-code-review",
+      "description": "Revisor de código Rails sênior. Analisa qualidade, simplicidade, segurança e performance de um arquivo específico. Aponta problemas com sugestões concretas de refatoração e gera code-review.md.",
+      "supports-headless": false,
+      "phase-name": "10-code-review",
+      "is-required": false,
+      "output-location": "docs/code-review"
+    }
+  ]
+}

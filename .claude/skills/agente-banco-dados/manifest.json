@@ -1,0 +1,15 @@
+{
+  "module-code": "custom",
+  "capabilities": [
+    {
+      "name": "agente-banco-dados",
+      "description": "Arquiteto de banco de dados. Define schema completo com relacionamentos, índices, performance e migrations Rails. Gera schema.md, schema.xml (kitt.lewagon) e ERD em Mermaid.",
+      "supports-headless": false,
+      "phase-name": "3-banco-dados",
+      "after": ["agente-arquitetura-navegacao", "skill-ux"],
+      "before": ["agente-prd"],
+      "is-required": true,
+      "output-location": "docs"
+    }
+  ]
+}

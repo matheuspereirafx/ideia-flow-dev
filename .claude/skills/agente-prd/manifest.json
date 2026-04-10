@@ -1,0 +1,15 @@
+{
+  "module-code": "custom",
+  "capabilities": [
+    {
+      "name": "agente-prd",
+      "description": "Gera PRD completo do sistema. Lê todos os docs + CLAUDE.md, identifica gaps, faz perguntas e gera resumo-executivo-prd.md, prd.md e prd.docx.",
+      "supports-headless": false,
+      "phase-name": "5-prd",
+      "after": ["skill-gerar-claude-md"],
+      "before": ["agente-sm"],
+      "is-required": true,
+      "output-location": "docs"
+    }
+  ]
+}

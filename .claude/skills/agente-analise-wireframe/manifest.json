@@ -1,0 +1,14 @@
+{
+  "module-code": "custom",
+  "capabilities": [
+    {
+      "name": "agente-analise-wireframe",
+      "description": "Analisa wireframes passados pelo usuário. Compara com ux.md do projeto e sugere melhorias concretas de composição, hierarquia visual, fluxo e usabilidade.",
+      "supports-headless": false,
+      "phase-name": "3-design",
+      "after": ["skill-ux"],
+      "is-required": false,
+      "output-location": "docs"
+    }
+  ]
+}

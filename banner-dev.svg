@@ -1,0 +1,56 @@
+<svg width="100%" viewBox="0 0 680 200" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Ideaflow Dev — Banner</title>
+  <desc>Banner do framework Ideaflow Dev de desenvolvimento Rails</desc>
+
+  <rect width="680" height="200" fill="#0a0a0a" rx="12"/>
+
+  <line x1="0" y1="50" x2="680" y2="50" stroke="#ffffff" stroke-width="0.3" opacity="0.06"/>
+  <line x1="0" y1="100" x2="680" y2="100" stroke="#ffffff" stroke-width="0.3" opacity="0.06"/>
+  <line x1="0" y1="150" x2="680" y2="150" stroke="#ffffff" stroke-width="0.3" opacity="0.06"/>
+  <line x1="170" y1="0" x2="170" y2="200" stroke="#ffffff" stroke-width="0.3" opacity="0.06"/>
+  <line x1="340" y1="0" x2="340" y2="200" stroke="#ffffff" stroke-width="0.3" opacity="0.06"/>
+  <line x1="510" y1="0" x2="510" y2="200" stroke="#ffffff" stroke-width="0.3" opacity="0.06"/>
+
+  <g transform="translate(60, 100)">
+    <polygon points="0,-36 36,0 0,36 -36,0" fill="none" stroke="#7C6AF7" stroke-width="1.5" opacity="0.9"/>
+    <polygon points="0,-22 22,0 0,22 -22,0" fill="#7C6AF7" opacity="0.12"/>
+    <text x="-10" y="5" font-family="monospace" font-size="14" fill="#7C6AF7" opacity="0.9" text-anchor="middle">&lt;/&gt;</text>
+  </g>
+
+  <text x="118" y="90" font-family="Arial, sans-serif" font-size="48" font-weight="700" fill="#ffffff" letter-spacing="-1">idea</text>
+  <text x="240" y="90" font-family="Arial, sans-serif" font-size="48" font-weight="300" fill="#7C6AF7" letter-spacing="-1">flow</text>
+  <text x="358" y="90" font-family="Arial, sans-serif" font-size="32" font-weight="300" fill="#ffffff" opacity="0.4" letter-spacing="-1"> dev</text>
+
+  <text x="118" y="118" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#ffffff" opacity="0.45" letter-spacing="2">RAILS DEVELOPMENT FRAMEWORK — AI AGENTS</text>
+
+  <line x1="118" y1="130" x2="560" y2="130" stroke="#7C6AF7" stroke-width="0.5" opacity="0.3"/>
+
+  <g font-family="Arial, sans-serif" font-size="10" fill="#ffffff" opacity="0.5">
+    <text x="118" y="150">/workflow-spec-completa</text>
+    <text x="118" y="150" dx="148">→</text>
+    <text x="118" y="150" dx="163">/agente-sm</text>
+    <text x="118" y="150" dx="228">→</text>
+    <text x="118" y="150" dx="243">/agente-qa</text>
+    <text x="118" y="150" dx="308">→</text>
+    <text x="118" y="150" dx="323">/agente-seeds</text>
+  </g>
+
+  <g font-family="Arial, sans-serif" font-size="10" fill="#ffffff" opacity="0.5">
+    <text x="118" y="168">/agente-banco-dados</text>
+    <text x="118" y="168" dx="120">→</text>
+    <text x="118" y="168" dx="135">/agente-prd</text>
+    <text x="118" y="168" dx="198">→</text>
+    <text x="118" y="168" dx="213">/agente-code-review</text>
+    <text x="118" y="168" dx="328">→</text>
+    <text x="118" y="168" dx="343" fill="#7C6AF7" opacity="0.9">production ready</text>
+  </g>
+
+  <rect x="118" y="178" width="80" height="14" rx="7" fill="#7C6AF7" opacity="0.15"/>
+  <text x="158" y="188" font-family="Arial, sans-serif" font-size="9" fill="#7C6AF7" text-anchor="middle" opacity="0.9">OPEN SOURCE</text>
+
+  <rect x="208" y="178" width="66" height="14" rx="7" fill="#ffffff" opacity="0.08"/>
+  <text x="241" y="188" font-family="Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle" opacity="0.6">CLAUDE CODE</text>
+
+  <rect x="284" y="178" width="44" height="14" rx="7" fill="#ffffff" opacity="0.08"/>
+  <text x="306" y="188" font-family="Arial, sans-serif" font-size="9" fill="#ffffff" text-anchor="middle" opacity="0.6">RAILS</text>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "module-code": "custom",
+  "capabilities": [
+    {
+      "name": "agente-sm",
+      "description": "Scrum Master e gestor ágil. Define Epics e User Stories com critérios de aceitação seguindo critérios INVEST, DoR e DoD. Lê prd.md, spec-tecnica.md e schema.md. Gera stories.md completo e priorizado.",
+      "supports-headless": false,
+      "phase-name": "9-sm",
+      "after": ["agente-revisor-arquitetura"],
+      "before": ["agente-qa"],
+      "is-required": true,
+      "output-location": "docs"
+    }
+  ]
+}

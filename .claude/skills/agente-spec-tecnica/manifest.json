@@ -1,0 +1,14 @@
+{
+  "module-code": "custom",
+  "capabilities": [
+    {
+      "name": "agente-spec-tecnica",
+      "description": "Define plataforma, stack tecnológica e funcionalidades do sistema com base nos outputs do framework de validação. Gera spec-tecnica.md para o agente de PRD.",
+      "supports-headless": false,
+      "phase-name": "1-spec-tecnica",
+      "before": ["agente-prd"],
+      "is-required": true,
+      "output-location": "docs"
+    }
+  ]
+}

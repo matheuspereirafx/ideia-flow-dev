@@ -1,0 +1,13 @@
+{
+  "module-code": "custom",
+  "capabilities": [
+    {
+      "name": "workflow-spec-completa",
+      "description": "Orquestrador do pipeline completo de especificação. Executa em sequência: spec-tecnica, arquitetura-navegacao, skill-ux, analise-wireframe (opcional), banco-dados, gerar-claude-md, prd e revisor-arquitetura.",
+      "supports-headless": false,
+      "phase-name": "0-workflow",
+      "is-required": false,
+      "output-location": "docs"
+    }
+  ]
+}

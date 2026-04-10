@@ -1,0 +1,13 @@
+{
+  "module-code": "custom",
+  "capabilities": [
+    {
+      "name": "skill-ux",
+      "description": "Skill customizada do framework de desenvolvimento.",
+      "supports-headless": false,
+      "phase-name": "2-design",
+      "is-required": false,
+      "output-location": "docs"
+    }
+  ]
+}
