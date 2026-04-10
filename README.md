@@ -438,3 +438,14 @@ Ideaflow (validação)          Ideaflow Dev (desenvolvimento)
 ## Licença
 
 MIT — use, modifique e distribua livremente.
+
+<div align="center">
+  <p>Desenvolvido com ♥ por <a href="https://github.com/matheuspereirafx">Matheus Pereira</a></p>
+  
+  <p>
+    <a href="https://github.com/matheuspereirafx">
+      <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
+</div>
+
