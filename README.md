@@ -1,9 +1,8 @@
 ![Ideaflow Dev Banner](./banner-dev.svg)
-
 <div align="center">
-  # 🚀 Ideaflow Dev — Framework de Desenvolvimento
+  # 🚀 Ideaflow Dev — Development Framework
   
-  **O pipeline definitivo de engenharia para transformar especificações em código Rails de alta performance, sem sair do terminal.**
+  **The definitive engineering pipeline to transform specifications into high-performance Rails code, directly from your terminal.**
 
   [![Ruby on Rails](https://img.shields.io/badge/Rails-D30001?style=for-the-badge&logo=ruby-on-rails&logoColor=white)](https://rubyonrails.org/)
   [![Claude AI](https://img.shields.io/badge/Claude_Code-7575FF?style=for-the-badge&logo=anthropic&logoColor=white)](https://anthropic.com/)
@@ -11,128 +10,128 @@
   [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 
   <p align="center">
-    <a href="#-o-que-é">O que é?</a> •
-    <a href="#-fluxo-completo">Workflow</a> •
-    <a href="#-agentes">Agentes</a> •
-    <a href="#-instalação">Instalação</a> •
-    <a href="#-integração">Integração</a>
+    <a href="#-what-is-it">Overview</a> •
+    <a href="#-full-workflow">Workflow</a> •
+    <a href="#-agents--commands">Agents</a> •
+    <a href="#-installation--setup">Setup</a> •
+    <a href="#-ideaflow-business-integration">Integration</a>
   </p>
 </div>
 
 ---
 
-## ✨ O que é o Ideaflow Dev?
+## ✨ What is Ideaflow Dev?
 
-O **Ideaflow Dev** é um conjunto de agentes de IA especializados que guiam todo o ciclo de vida de uma aplicação (com foco em **Ruby on Rails**). Ele atua desde a definição da stack técnica até a revisão final de segurança e qualidade.
+**Ideaflow Dev** is a suite of specialized AI agents designed to guide the entire Software Development Life Cycle (SDLC), with a primary focus on **Ruby on Rails**. It bridges the gap between raw ideas and production-ready code, covering everything from tech stack definition to security auditing and code review.
 
-Cada agente possui uma responsabilidade única e consome os *outputs* dos agentes anteriores, garantindo que o contexto do projeto nunca se perca.
+Each agent has a specific responsibility and consumes the *outputs* of previous agents, ensuring that project context is never lost during the development process.
 
-**Stack Padrão Recomendada:**
+**Recommended Default Stack:**
 * **Backend:** Ruby on Rails + PostgreSQL
 * **Frontend:** StimulusJS + SCSS
-* **Assets:** Cloudinary
+* **Assets/Storage:** Cloudinary
 
 ---
 
-## 🔄 Fluxo Completo de Desenvolvimento
+## 🔄 Full Development Workflow
 
-O pipeline segue uma ordem lógica de engenharia de software para garantir que o código seja escrito apenas após uma especificação sólida:
+The pipeline follows a logical software engineering sequence to ensure code is only written after a solid specification is in place:
 
-1.  **Docs Iniciais:** Inputs vindo do *Ideaflow Business* (Validação).
-2.  **Spec Completa:** Orquestração de stack, banco de dados e UX.
-3.  **Contextualização:** Geração do `CLAUDE.md` para alinhar a IA ao projeto.
-4.  **Agilidade:** Criação de Epics e User Stories (INVEST).
-5.  **Qualidade:** Planejamento de testes (QA) e geração de Seeds realistas.
-6.  **Review:** Revisão técnica e de segurança antes do merge.
+1.  **Initial Docs:** Inputs sourced from *Ideaflow Business* (Validation phase).
+2.  **Full Spec:** Orchestration of tech stack, database modeling, and UX flows.
+3.  **Contextualization:** Automatic generation of `CLAUDE.md` to align AI with the project.
+4.  **Agile Management:** Creation of Epics and User Stories using **INVEST** principles.
+5.  **Quality Assurance:** QA planning and generation of realistic, idempotent Seeds.
+6.  **Security Review:** Senior-level architectural and security audit before merging.
 
 ---
 
-## 🤖 Agentes e Comandos
+## 🤖 Agents & Commands
 
-### 🏗️ Especificação (Architect Level)
-| Comando | Função | Output Principal |
+### 🏗️ Specification (Architect Level)
+| Command | Function | Primary Output |
 | :--- | :--- | :--- |
-| `/workflow-spec-completa` | Orquestra todo o pipeline de spec em sequência. | Documentação completa |
-| `/agente-spec-tecnica` | Define plataforma, stack, auth e priorização MoSCoW. | `spec-tecnica.md` |
-| `/agente-arquitetura-navegacao` | Mapeia telas e fluxos com diagramas Mermaid. | `arquitetura-navegacao.md` |
-| `/agente-banco-dados` | Modela o banco (PostgreSQL) e gera migrations Rails. | `schema.md` + `schema.xml` |
-| `/agente-prd` | Consolida o PRD técnico e institucional (Word/Markdown). | `prd.md` |
-| `/agente-revisor-arquitetura` | Auditoria de segurança (OWASP) e consistência técnica. | `security-review.md` |
+| `/workflow-spec-completa` | Orchestrates the entire specification pipeline. | Full Documentation |
+| `/agente-spec-tecnica` | Defines platform, stack, auth, and MoSCoW prioritization. | `spec-tecnica.md` |
+| `/agente-arquitetura-navegacao` | Maps screens and flows using Mermaid diagrams. | `navigation.md` |
+| `/agente-banco-dados` | Models the DB (PostgreSQL) and generates Rails migrations. | `schema.md` + `schema.xml` |
+| `/agente-prd` | Consolidates Technical and Institutional PRDs. | `prd.md` |
+| `/agente-revisor-arquitetura` | OWASP security audit and architectural consistency check. | `security-review.md` |
 
-### 💻 Desenvolvimento (Lead Dev Level)
-| Comando | Função | Output Principal |
+### 💻 Development (Lead Dev Level)
+| Command | Function | Primary Output |
 | :--- | :--- | :--- |
-| `/agente-sm` | Scrum Master: gera Backlog, Epics e User Stories. | `stories.md` |
-| `/agente-qa` | Planeja a cobertura e gera código RSpec (Unit/Request/System). | `qa-plan.md` + Specs |
-| `/agente-seeds` | Cria dados realistas, idempotentes e coerentes. | `db/seeds.rb` |
-| `/agente-code-review` | Revisor sênior: foca em N+1, Segurança e Refatoração. | `review.md` |
+| `/agente-sm` | Scrum Master: Generates Backlog, Epics, and User Stories. | `stories.md` |
+| `/agente-qa` | Plans coverage and generates RSpec code (Unit/Request/System). | `qa-plan.md` + Specs |
+| `/agente-seeds` | Creates realistic, domain-coherent, and idempotent data. | `db/seeds.rb` |
+| `/agente-code-review` | Senior Review: Focuses on N+1, security, and refactoring. | `review.md` |
 
 ---
 
-## 📦 Instalação e Setup
+## 📦 Installation & Setup
 
-### Pré-requisitos
+### Prerequisites
 * Node.js v20+
-* Claude Code instalado
-* Projeto Rails inicializado
+* Claude Code installed
+* Initialized Rails project
 
-### Configuração
+### Configuration
 ```bash
-# 1. Clone o repositório do framework
+# 1. Clone the framework repository
 git clone [https://github.com/matheuspereirafx/ideaflow-dev.git](https://github.com/matheuspereirafx/ideaflow-dev.git)
 
-# 2. Entre na pasta do seu projeto de destino
-cd meu-projeto-rails
+# 2. Enter your target Rails project directory
+cd my-rails-project
 
-# 3. Copie as "skills" dos agentes para o seu projeto
-cp -r /caminho/ideaflow-dev/.claude/skills .claude/
+# 3. Copy the agent "skills" to your project
+cp -r /path/to/ideaflow-dev/.claude/skills .claude/
 
-# 4. Importe os outputs do Ideaflow Business (se houver)
+# 4. Import Ideaflow Business outputs (if applicable)
 mkdir docs
-cp /caminho/ideaflow/output/*.md docs/
+cp /path/to/ideaflow/output/*.md docs/
 
-# 5. Inicie o fluxo
+# 5. Start the workflow
 claude
 > /workflow-spec-completa
 ```
 
 ---
 
-## 🗂️ Estrutura de Pastas Gerada
+## 🗂️ Generated Folder Structure
 
 ```text
-meu-projeto-rails/
+my-rails-project/
 ├── .claude/
-│   ├── CLAUDE.md              # Contexto global autogerado
-│   └── skills/                # Inteligência dos agentes
-├── docs/                      # Documentação técnica viva
+│   ├── CLAUDE.md              # Auto-generated global project context
+│   └── skills/                # Agent intelligence and logic
+├── docs/                      # Living technical documentation
 │   ├── spec-tecnica.md
 │   ├── ux.md
-│   ├── schema.xml             # Importe em [kitt.lewagon.com/db](https://kitt.lewagon.com/db)
-│   └── code-review/           # Histórico de revisões
+│   ├── schema.xml             # Import at [kitt.lewagon.com/db](https://kitt.lewagon.com/db)
+│   └── code-review/           # Historical review logs
 ├── db/
-│   └── seeds.rb               # Seeds inteligentes
-└── spec/                      # Testes automatizados (QA)
+│   └── seeds.rb               # Intelligent development seeds
+└── spec/                      # Automated tests (QA generated)
 ```
 
 ---
 
-## 💡 Integração com Ideaflow (Business)
+## 💡 Ideaflow Business Integration
 
-Este framework é a continuação direta do **Ideaflow Business**. Enquanto um valida a dor do mercado e o modelo de negócio, o **Ideaflow Dev** transforma essa validação em uma aplicação pronta para produção.
+This framework is the direct continuation of **Ideaflow Business** — a business validation pipeline. While the Business phase validates market pain and business models, **Ideaflow Dev** transforms that validation into a production-ready application.
 
-> **Ideaflow (Validação)** → `docs/ideia.md` → **Ideaflow Dev (Código)**
+> **Ideaflow (Validation)** → `docs/ideia.md` → **Ideaflow Dev (Code)**
 
 ---
 
-## 🤝 Contribuindo
+## 🤝 Contributing
 
-Este projeto segue a licença MIT. Sinta-se à vontade para propor novos agentes ou melhorias nas *skills* atuais via Pull Request.
+This project is licensed under the MIT License. Feel free to propose new agents or improvements to current skills via Pull Requests.
 
 ---
 
 <div align="center">
-  <p>Idealizado e desenvolvido por <a href="https://github.com/matheuspereirafx">Matheus Pereira</a></p>
+  <p>Envisioned and developed by <a href="https://github.com/matheuspereirafx">Matheus Pereira</a></p>
   
   <p>
     <a href="https://github.com/matheuspereirafx">
